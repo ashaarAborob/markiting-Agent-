@@ -1,0 +1,195 @@
+{
+  "Nike": {
+    "policies": [
+      "No medical or health claims",
+      "No political or sensitive content",
+      "Tone must be bold, empowering, athletic",
+      "Do not mention competitors directly",
+      "Avoid sustainability claims unless approved"
+    ],
+    "restricted_words": ["cure", "heal", "guarantee", "fastest", "exclusive deal"],
+    "ad_rules": "Follow sports-performance messaging only."
+  },
+  "Zara": {
+    "policies": [
+      "No sustainability claims unless proven",
+      "Neutral, modern tone",
+      "Avoid emotional exaggeration",
+      "Do not show children in product ads unless approved"
+    ],
+    "restricted_words": ["eco-friendly", "sustainable", "organic"],
+    "ad_rules": "Focus on style and minimalism."
+  },
+  "Apple": {
+    "policies": [
+      "No hardware performance promises not verified",
+      "Tone must be clean, premium, minimalist",
+      "No comparisons with unnamed competitors",
+      "No technical specs unless accurate"
+    ],
+    "restricted_words": ["fastest ever", "cheap", "discount"],
+    "ad_rules": "Highlight innovation and user experience."
+  },
+    "Coffee Shop Campaign": {
+        "topics": ["New coffee flavors", "Seasonal promotions", "Customer engagement", "Loyalty programs", "Sustainability initiatives"],
+        "mandatory_elements": ["Brand logo", "CTA (Call to Action)", "Hashtags related to coffee", "Promotion details", "Store location"]
+    },
+    "Fitness App Launch": {
+        "topics": ["App features", "Fitness challenges", "User testimonials", "Nutrition tips", "Workout plans", "Live classes"],
+        "mandatory_elements": ["App download link", "CTA to join challenges", "Hashtags related to fitness", "Subscription info", "Instructor info"]
+    },
+    "Eco-friendly Product Line": {
+        "topics": ["Sustainability", "Eco-friendly packaging", "Green lifestyle tips", "Carbon footprint", "Recycling programs", "Certifications"],
+        "mandatory_elements": ["Brand logo", "CTA to shop", "Hashtags about sustainability", "Product certifications", "Recycling info"]
+    },
+    "Online Learning Platform": {
+        "topics": ["New courses", "Student success stories", "Learning tips", "Instructor highlights", "Webinars & workshops", "Certification programs"],
+        "mandatory_elements": ["CTA to enroll", "Platform link", "Hashtags about education", "Course list", "Instructor info"]
+    },
+    "Mobile Game Release": {
+        "topics": ["Game features", "Levels & gameplay", "Player reviews", "Competitions", "In-game events", "Exclusive content"],
+        "mandatory_elements": ["Download link", "CTA to play", "Hashtags about gaming", "Trailer video", "In-app purchase info"]
+    },
+    "Fashion Brand Launch": {
+        "topics": ["New collection", "Seasonal trends", "Celebrity endorsements", "Sustainability", "Store openings", "Behind the scenes content"],
+        "mandatory_elements": ["Brand logo", "CTA to shop", "Hashtags about fashion", "Collection images", "Store links"]
+    },
+    "Smart Home Devices": {
+        "topics": ["Device features", "Home automation tips", "Integration guides", "Customer testimonials", "Energy efficiency", "Security features"],
+        "mandatory_elements": ["Brand logo", "CTA to buy", "Hashtags about smart home", "Installation guides", "Product link"]
+    },
+    "Travel Agency Promotions": {
+        "topics": ["Destinations", "Travel packages", "Customer stories", "Seasonal discounts", "Travel tips", "Local experiences"],
+        "mandatory_elements": ["Booking link", "CTA to book", "Hashtags about travel", "Special offers", "Travel itinerary"]
+    },
+    "Restaurant Campaign": {
+        "topics": ["Menu highlights", "Chef specials", "Seasonal promotions", "Events & catering", "Customer reviews", "New branches"],
+        "mandatory_elements": ["Brand logo", "CTA to reserve", "Hashtags about food", "Menu images", "Reservation link"]
+    },
+    "Tech Product Launch": {
+        "topics": ["Product features", "Comparison with competitors", "Launch event", "User testimonials", "Software updates", "Hardware specs"],
+        "mandatory_elements": ["Product link", "CTA to buy", "Hashtags about tech", "Video demos", "Specs sheet"]
+    },
+    "Beauty Brand Campaign": {
+        "topics": ["New products", "Tutorials", "Seasonal promotions", "Influencer reviews", "Skincare tips", "Makeup trends"],
+        "mandatory_elements": ["Brand logo", "CTA to shop", "Hashtags about beauty", "Tutorial videos", "Product images"]
+    },
+    "Financial App Launch": {
+        "topics": ["App features", "Savings tips", "User testimonials", "Security & privacy", "Financial planning", "Investment guides"],
+        "mandatory_elements": ["App download link", "CTA to register", "Hashtags about finance", "Pricing info", "Tutorials"]
+    },
+    "E-commerce Sale": {
+        "topics": ["Discounted products", "Category highlights", "Flash sales", "Customer reviews", "Free shipping offers", "Seasonal promotions"],
+        "mandatory_elements": ["CTA to shop", "Hashtags about shopping", "Product images", "Sale duration", "Promo codes"]
+    },
+    "Music Festival Promo": {
+        "topics": ["Artist line-up", "Tickets info", "Venue details", "Sponsors", "Event schedule", "After movies"],
+        "mandatory_elements": ["Ticket link", "CTA to buy", "Hashtags about music", "Festival images", "Event map"]
+    },
+    "Healthcare Campaign": {
+        "topics": ["Health tips", "Preventive care", "Doctor interviews", "Patient stories", "Seasonal awareness", "New services"],
+        "mandatory_elements": ["CTA to learn more", "Hashtags about health", "Clinic info", "Brochures", "Doctor profiles"]
+    },
+    "Gaming Console Launch": {
+        "topics": ["Console features", "Exclusive games", "Launch event", "User reviews", "Accessories", "Game updates"],
+        "mandatory_elements": ["CTA to buy", "Hashtags about gaming", "Demo videos", "Pre-order link", "Bundle info"]
+    },
+    "Online Marketplace": {
+        "topics": ["New sellers", "Featured products", "User testimonials", "Discount offers", "Seasonal promotions", "Category highlights"],
+        "mandatory_elements": ["CTA to visit site", "Hashtags about marketplace", "Product categories", "Seller info", "Promo codes"]
+    },
+    "Food Delivery App": {
+        "topics": ["New restaurants", "Discount codes", "Delivery tips", "Customer reviews", "Seasonal menus", "Popular dishes"],
+        "mandatory_elements": ["App download link", "CTA to order", "Hashtags about food delivery", "Promo codes", "Restaurant info"]
+    },
+    "Sports Event Promo": {
+        "topics": ["Teams and players", "Match schedule", "Ticket info", "Fan engagement", "Live streaming", "Merchandise"],
+        "mandatory_elements": ["CTA to buy tickets", "Hashtags about sports", "Event images", "Schedule details", "Merch link"]
+    },
+    "Charity Campaign": {
+        "topics": ["Cause awareness", "Donor stories", "Fundraising goals", "Events", "Volunteer opportunities", "Impact statistics"],
+        "mandatory_elements": ["Donation link", "CTA to support", "Hashtags about charity", "Stories & images", "Volunteer sign-up"]
+    },
+    "Automotive Launch": {
+        "topics": ["New car models", "Features & specs", "Test drives", "Customer testimonials", "Financing options", "Dealership events"],
+        "mandatory_elements": ["CTA to book test drive", "Hashtags about cars", "Vehicle images", "Pricing info", "Dealership info"]
+    },
+    "Real Estate Campaign": {
+        "topics": ["New properties", "Virtual tours", "Agent highlights", "Pricing info", "Customer testimonials", "Neighborhood info"],
+        "mandatory_elements": ["CTA to inquire", "Hashtags about real estate", "Property images", "Virtual tour links", "Agent contact"]
+    }, 
+
+    "Coffee Shop Campaign": {
+        "topics": ["New coffee flavors", "Seasonal promotions", "Customer engagement", "Loyalty programs", "Sustainability initiatives"],
+        "mandatory_elements": ["Brand logo", "CTA (Call to Action)", "Hashtags related to coffee", "Promotion details", "Store location"]
+    },
+    "Fitness App Launch": {
+        "topics": ["App features", "Fitness challenges", "User testimonials", "Nutrition tips", "Workout plans"],
+        "mandatory_elements": ["App download link", "CTA to join challenges", "Hashtags related to fitness", "Subscription info"]
+    },
+    "Eco-friendly Product Line": {
+        "topics": ["Sustainability", "Eco-friendly packaging", "Green lifestyle tips", "Carbon footprint", "Recycling programs"],
+        "mandatory_elements": ["Brand logo", "CTA to shop", "Hashtags about sustainability", "Product certifications"]
+    },
+    "Online Learning Platform": {
+        "topics": ["New courses", "Student success stories", "Learning tips", "Instructor highlights", "Webinars & workshops"],
+        "mandatory_elements": ["CTA to enroll", "Platform link", "Hashtags about education", "Course list"]
+    },
+    "Mobile Game Release": {
+        "topics": ["Game features", "Levels & gameplay", "Player reviews", "Competitions", "In-game events"],
+        "mandatory_elements": ["Download link", "CTA to play", "Hashtags about gaming", "Trailer video"]
+    },
+    "Fashion Brand Launch": {
+        "topics": ["New collection", "Seasonal trends", "Celebrity endorsements", "Sustainability", "Store openings"],
+        "mandatory_elements": ["Brand logo", "CTA to shop", "Hashtags about fashion", "Collection images"]
+    },
+    "Smart Home Devices": {
+        "topics": ["Device features", "Home automation tips", "Integration guides", "Customer testimonials", "Energy efficiency"],
+        "mandatory_elements": ["Brand logo", "CTA to buy", "Hashtags about smart home", "Installation guides"]
+    },
+    "Travel Agency Promotions": {
+        "topics": ["Destinations", "Travel packages", "Customer stories", "Seasonal discounts", "Travel tips"],
+        "mandatory_elements": ["Booking link", "CTA to book", "Hashtags about travel", "Special offers"]
+    },
+    "Restaurant Campaign": {
+        "topics": ["Menu highlights", "Chef specials", "Seasonal promotions", "Events & catering", "Customer reviews"],
+        "mandatory_elements": ["Brand logo", "CTA to reserve", "Hashtags about food", "Menu images"]
+    },
+    "Tech Product Launch": {
+        "topics": ["Product features", "Comparison with competitors", "Launch event", "User testimonials", "Software updates"],
+        "mandatory_elements": ["Product link", "CTA to buy", "Hashtags about tech", "Video demos"]
+    },
+    "Beauty Brand Campaign": {
+        "topics": ["New products", "Tutorials", "Seasonal promotions", "Influencer reviews", "Skincare tips"],
+        "mandatory_elements": ["Brand logo", "CTA to shop", "Hashtags about beauty", "Tutorial videos"]
+    },
+    "Financial App Launch": {
+        "topics": ["App features", "Savings tips", "User testimonials", "Security & privacy", "Financial planning"],
+        "mandatory_elements": ["App download link", "CTA to register", "Hashtags about finance", "Pricing info"]
+    },
+    "E-commerce Sale": {
+        "topics": ["Discounted products", "Category highlights", "Flash sales", "Customer reviews", "Free shipping offers"],
+        "mandatory_elements": ["CTA to shop", "Hashtags about shopping", "Product images", "Sale duration"]
+    },
+    "Music Festival Promo": {
+        "topics": ["Artist line-up", "Tickets info", "Venue details", "Sponsors", "Event schedule"],
+        "mandatory_elements": ["Ticket link", "CTA to buy", "Hashtags about music", "Festival images"]
+    },
+    "Healthcare Campaign": {
+        "topics": ["Health tips", "Preventive care", "Doctor interviews", "Patient stories", "Seasonal awareness"],
+        "mandatory_elements": ["CTA to learn more", "Hashtags about health", "Clinic info", "Brochures"]
+    },
+    "Gaming Console Launch": {
+        "topics": ["Console features", "Exclusive games", "Launch event", "User reviews", "Accessories"],
+        "mandatory_elements": ["CTA to buy", "Hashtags about gaming", "Demo videos", "Pre-order link"]
+    },
+    "Online Marketplace": {
+        "topics": ["New sellers", "Featured products", "User testimonials", "Discount offers", "Seasonal promotions"],
+        "mandatory_elements": ["CTA to visit site", "Hashtags about marketplace", "Product categories", "Seller info"]
+    },
+    "Food Delivery App": {
+        "topics": ["New restaurants", "Discount codes", "Delivery tips", "Customer reviews", "Seasonal menus"],
+        "mandatory_elements": ["App download link", "CTA to order", "Hashtags about food delivery", "Promo codes"]
+    }
+}
+
